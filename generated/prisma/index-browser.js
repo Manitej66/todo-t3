@@ -121,9 +121,10 @@ exports.Prisma.TransactionIsolationLevel = makeStrictEnum({
   Serializable: 'Serializable'
 });
 
-exports.Prisma.PostScalarFieldEnum = {
+exports.Prisma.TodoScalarFieldEnum = {
   id: 'id',
-  name: 'name',
+  title: 'title',
+  completed: 'completed',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
 };
@@ -140,7 +141,7 @@ exports.Prisma.QueryMode = {
 
 
 exports.Prisma.ModelName = {
-  Post: 'Post'
+  Todo: 'Todo'
 };
 
 /**
